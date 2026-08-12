@@ -1,0 +1,10 @@
+title: John Gilligan
+description: >-
+  Applied AI on production infrastructure. MCP servers, evals, telemetry,
+  and what breaks when models sit in front of real users.
+theme: minima
+url: "https://johngilligan2.github.io"
+author:
+  name: John Gilligan
+header_pages: []
+show_excerpts: true
