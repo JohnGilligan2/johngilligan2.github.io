@@ -8,3 +8,15 @@ author:
   name: John Gilligan
 header_pages: []
 show_excerpts: true
+
+# Link previews. jekyll-seo-tag reads page.image, so inject a site-wide
+# default through Jekyll defaults: every existing and future post inherits it
+# without touching front matter. Override per-post by setting `image:` there.
+twitter:
+  card: summary_large_image
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/og-default.png
